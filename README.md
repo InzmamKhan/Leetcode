@@ -139,6 +139,7 @@ This repository serves as a personal archive for Java-based solutions to various
 | [3886-sum-of-sortable-integers](https://github.com/InzmamKhan/Leetcode/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/InzmamKhan/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/InzmamKhan/Leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/InzmamKhan/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -793,6 +794,7 @@ This repository serves as a personal archive for Java-based solutions to various
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/InzmamKhan/Leetcode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/InzmamKhan/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/InzmamKhan/Leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/InzmamKhan/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
